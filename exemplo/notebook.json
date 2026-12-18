@@ -1,0 +1,60 @@
+{
+  "age": 72,
+  "flag": false,
+  "items": [
+    {
+      "title": "Priority health appointment",
+      "category": "health",
+      "status": "progress",
+      "weight": 3,
+      "days": 12,
+      "evidence": true,
+      "severity": 3
+    },
+    {
+      "title": "Free urban transport card",
+      "category": "transport",
+      "status": "done",
+      "weight": 2,
+      "days": 0,
+      "evidence": true,
+      "severity": 2
+    },
+    {
+      "title": "Pension statement review",
+      "category": "finance",
+      "status": "pending",
+      "weight": 3,
+      "days": 20,
+      "evidence": false,
+      "severity": 3
+    },
+    {
+      "title": "Home safety adaptations",
+      "category": "housing",
+      "status": "pending",
+      "weight": 2,
+      "days": 9,
+      "evidence": false,
+      "severity": 2
+    },
+    {
+      "title": "Protection against financial abuse",
+      "category": "respect",
+      "status": "urgent",
+      "weight": 4,
+      "days": 4,
+      "evidence": false,
+      "severity": 5
+    },
+    {
+      "title": "Family contact and visits plan",
+      "category": "respect",
+      "status": "done",
+      "weight": 1,
+      "days": 0,
+      "evidence": true,
+      "severity": 1
+    }
+  ]
+}
